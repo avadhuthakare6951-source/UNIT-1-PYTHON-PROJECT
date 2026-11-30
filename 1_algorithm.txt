@@ -1,0 +1,39 @@
+ALGORITHM: THE "PYTHON PIONEER" INTERACTIVE APPLICATION
+Student Name: Avadhut Shivaji Thakare | PRN: 2126UMLM1174
+================================================================================
+
+Step 1: START
+Step 2: Display the welcome banner ("PYTHON PIONEER QUIZ").
+Step 3: Prompt the user to enter their name and store it in variable `name`.
+Step 4: Greet the user using `name` and display the quiz instructions (enter A, B, C, or D).
+Step 5: Begin an infinite `while True` loop to manage quiz sessions:
+    Step 5.1: Initialize `score = 0`.
+    Step 5.2: For each question (Q1 to Q7):
+        a. Display the question text and options (A, B, C, D).
+        b. Read user input, remove leading/trailing whitespace (`.strip()`), and convert to lowercase (`.lower()`). Store in `answer`.
+        c. Check if `answer` matches the correct option:
+           - Q1: 'b' (input())
+           - Q2: 'a' (10)
+           - Q3: 'c' (/)
+           - Q4: 'b' (while)
+           - Q5: 'a' (List)
+           - Q6: 'c' (def)
+           - Q7: 'b' (#)
+        d. If `answer` is correct:
+           - Print "Correct!"
+           - Increment `score` by 1 (`score += 1`).
+        e. Else if `answer` is one of the other valid option letters:
+           - Print "Incorrect. The right answer was <Correct Option>."
+        f. Else:
+           - Print "Invalid answer. The right answer was <Correct Option>."
+Step 6: Display the quiz completion banner along with `name` and final `score` out of 7.
+Step 7: Evaluate `score` to display a performance tier message:
+    - If `score == 7`: Print "Excellent job! You are a Python Pioneer!"
+    - Else if `score >= 4`: Print "Good effort! Keep practicing Python."
+    - Else (`score < 4`): Print "You need more practice. Keep learning!"
+Step 8: Prompt the user: "Would you like to play again? (yes/no): ", strip whitespace, convert to lowercase, and store in `play_again`.
+Step 9: Check `play_again`:
+    - If `play_again == "yes"`: Print "Starting a new game...", reset `score = 0`, and repeat from Step 5.
+    - Else if `play_again == "no"`: Print farewell message with `name` and `break` out of the loop.
+    - Else: Print "Invalid choice. Game ended." and `break` out of the loop.
+Step 10: STOP
